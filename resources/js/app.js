@@ -1,5 +1,5 @@
 import Vue from "vue";
-Vue.component("Main", require("./components/Main").default);
+Vue.component("blog-app", require("./components/Main").default);
 
 const app = new Vue({
     el: "#app"
